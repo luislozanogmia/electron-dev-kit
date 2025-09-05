@@ -1,6 +1,6 @@
 # Electron Window Protection
 
-> ⚠️ Experimental macOS window management — use at your own risk. Requires Accessibility permissions.
+> 🔬 Research preview: macOS window management. Requires Accessibility permissions.
 
 Electron apps on macOS can’t easily reserve screen space (e.g. for docks or sidebars). This package ensures your app’s UI stays visible by automatically moving overlapping windows out of the way.
 
